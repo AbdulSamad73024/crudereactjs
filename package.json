@@ -1,4 +1,5 @@
 {
+  "homepage": "https://github.com/AbdulSamad73024/crudereactjs.git",
   "name": "employee-client",
   "private": true,
   "version": "0.0.0",
@@ -13,6 +14,7 @@
     "@hookform/resolvers": "^5.2.2",
     "axios": "^1.12.2",
     "bootstrap": "^5.3.8",
+    "gh-pages": "^6.3.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-hook-form": "^7.64.0",
